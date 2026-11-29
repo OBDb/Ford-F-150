@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     F150_BATT_AGE: 54
   response: '72E056240270036'
+- expected_values:
+    F150_BATT_AGE: 79
+  response: 72E05624027004F
