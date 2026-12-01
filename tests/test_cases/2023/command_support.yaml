@@ -354,6 +354,7 @@ unsupported_commands_by_ecu:
   "7DF":
   - 7DF.012F
   "7E0":
+  - 7E0.015B:BAT_SOC
   - 7E0.220519
   - 7E0.221310
   - 7E0.22402A
