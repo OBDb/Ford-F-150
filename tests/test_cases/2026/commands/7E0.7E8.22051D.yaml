@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22051D
+test_cases:
+- expected_values:
+    F150_CYL_HEAD_T: 48
+  response: 7E80462051D58
+- expected_values:
+    F150_CYL_HEAD_T: 50
+  response: 7E80462051D5A

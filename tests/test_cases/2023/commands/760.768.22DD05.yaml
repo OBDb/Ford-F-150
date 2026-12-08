@@ -1,0 +1,26 @@
+command_id: 760.768.22DD05
+test_cases:
+- expected_values:
+    F150_OUTDOOR_T_BCM: 3
+  response: 7680462DD052B
+- expected_values:
+    F150_OUTDOOR_T_BCM: 4
+  response: 7680462DD052C
+- expected_values:
+    F150_OUTDOOR_T_BCM: 5
+  response: 7680462DD052D
+- expected_values:
+    F150_OUTDOOR_T_BCM: 6
+  response: 7680462DD052E
+- expected_values:
+    F150_OUTDOOR_T_BCM: 7
+  response: 7680462DD052F
+- expected_values:
+    F150_OUTDOOR_T_BCM: 8
+  response: 7680462DD0530
+- expected_values:
+    F150_OUTDOOR_T_BCM: 9
+  response: 7680462DD0531
+- expected_values:
+    F150_OUTDOOR_T_BCM: 215
+  response: 7680462DD05FF
