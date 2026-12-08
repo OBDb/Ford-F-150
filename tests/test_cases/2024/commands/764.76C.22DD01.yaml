@@ -1,0 +1,5 @@
+command_id: 764.76C.22DD01
+test_cases:
+- expected_values:
+    F150_ODO_FSM: 0
+  response: 76C0662DD01000000

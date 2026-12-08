@@ -1,0 +1,11 @@
+command_id: 760.768.223302
+test_cases:
+- expected_values:
+    F150_BCM_STEER_ANG_ACT: -450.3
+  response: 768056233020CE1
+- expected_values:
+    F150_BCM_STEER_ANG_ACT: -9.9
+  response: '768056233021E15'
+- expected_values:
+    F150_BCM_STEER_ANG_ACT: 5773
+  response: 76805623302FFFF

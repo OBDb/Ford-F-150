@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F45E
+test_cases:
+- expected_values:
+    F150_ENG_FUEL_RATE: 0
+  response: 7E80562F45E0000
+- expected_values:
+    F150_ENG_FUEL_RATE: 10.1
+  response: 7E80562F45E00CA
+- expected_values:
+    F150_ENG_FUEL_RATE: 15.65
+  response: 7E80562F45E0139

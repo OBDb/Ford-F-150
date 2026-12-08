@@ -1,0 +1,5 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    F150_ODO_PSCM: 772
+  response: 7380662DD01000304

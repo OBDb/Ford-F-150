@@ -1,0 +1,5 @@
+command_id: 760.768.22DD05
+test_cases:
+- expected_values:
+    F150_OUTDOOR_T_BCM: 32
+  response: 7680462DD0548

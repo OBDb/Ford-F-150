@@ -67,7 +67,7 @@ unsupported_commands_by_ecu:
   "760":
   - 760.768.223201|f=-2015:F150_STEER_ANG
   "764":
-  - 764.22DD01
+  - 764.76C.22DD01:F150_ODO_FSM
   "7DF":
   - 7DF.220519
   - 7DF.221310
