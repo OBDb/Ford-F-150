@@ -118,7 +118,7 @@
   "signals": [
     {"id": "F150_BRK_HYD_KPA", "path": "Brakes", "fmt": { "len": 16, "max": 30000, "mul": 333, "div": 10, "unit": "kilopascal" }, "name": "Brake fluid line hydraulic pressure"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2823"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2025 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2823"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_BRK_PDL_PCT", "path": "Brakes", "fmt": { "len": 16, "max": 100, "min": -10, "div": 100, "sign": true, "unit": "percent" }, "name": "Brake pedal position"}
   ]},
@@ -170,7 +170,7 @@
   "signals": [
     {"id": "F150_OUTDOOR_T_BCM", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Outdoor temperature, BCM"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "F40D"}, "freq": 2, "dbgfilter": { "to": 2020, "from": 2025 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "F40D"}, "freq": 2, "dbgfilter": { "to": 2020, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_VSS_760", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
   ]},
@@ -471,7 +471,7 @@
   "signals": [
     {"id": "F150_GRILL_SHUT_DC", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Grill shutter duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0914"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2009, 2010, 2011, 2013, 2014, 2015, 2017, 2020], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0914"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2009, 2010, 2011, 2013, 2014, 2015, 2017, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_APP1_V", "path": "Control", "fmt": { "len": 16, "max": 5, "div": 1024, "unit": "volts" }, "name": "Accelerator pedal position sensor 1 voltage"}
   ]},
