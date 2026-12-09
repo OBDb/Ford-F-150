@@ -21,22 +21,27 @@ test_cases:
     72E100C62280B34DFE3
     72E21A5030200464E00
 - expected_values:
+    F150_TYRE_T: 21
+  response: |-
+    72E100C62280B34DFE3
+    72E21A503073D46C900
+- expected_values:
     F150_TYRE_T: -40
   response: |-
     72E100C62280B34E04B
     72E217D02DA00467A00
 - expected_values:
+    F150_TYRE_T: 23
+  response: |-
+    72E100C62280B34E04B
+    72E21B502EE3F463F00
+- expected_values:
+    F150_TYRE_T: 24
+  response: |-
+    72E100C62280B34E04B
+    72E21B502EE40464000
+- expected_values:
     F150_TYRE_T: -40
   response: |-
     72E100C62280B34E056
     72E216002BC00465C00
-- expected_values:
-    F150_TYRE_T: 13
-  response: |-
-    72E100C62280B34E056
-    72E216002C63506A300
-- expected_values:
-    F150_TYRE_T: 26
-  response: |-
-    72E100C62280B34E056
-    72E216002F84206BA00
