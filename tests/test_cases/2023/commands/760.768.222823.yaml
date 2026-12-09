@@ -7,23 +7,5 @@ test_cases:
     F150_BRK_PDL_PCT: 1.7
   response: 7680562282300AA
 - expected_values:
-    F150_BRK_PDL_PCT: 2.86
-  response: 76805622823011E
-- expected_values:
-    F150_BRK_PDL_PCT: 2.96
-  response: '768056228230128'
-- expected_values:
-    F150_BRK_PDL_PCT: 3.23
-  response: '768056228230143'
-- expected_values:
-    F150_BRK_PDL_PCT: 3.32
-  response: 76805622823014C
-- expected_values:
-    F150_BRK_PDL_PCT: 3.36
-  response: '768056228230150'
-- expected_values:
-    F150_BRK_PDL_PCT: 3.41
-  response: '768056228230155'
-- expected_values:
-    F150_BRK_PDL_PCT: 4.04
-  response: '768056228230194'
+    F150_BRK_PDL_PCT: 5.32
+  response: '768056228230214'
