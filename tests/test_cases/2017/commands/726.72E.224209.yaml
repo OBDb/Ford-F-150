@@ -1,0 +1,26 @@
+command_id: 726.72E.224209
+test_cases:
+- expected_values:
+    F150_BAT_CURRENT: 26.75
+  response: 72E0762420900006BC0
+- expected_values:
+    F150_BAT_CURRENT: 30
+  response: '72E0762420900007860'
+- expected_values:
+    F150_BAT_CURRENT: 31.25
+  response: 72E0762420900007D80
+- expected_values:
+    F150_BAT_CURRENT: 32
+  response: '72E0762420900008020'
+- expected_values:
+    F150_BAT_CURRENT: 32
+  response: '72E0762420900008080'
+- expected_values:
+    F150_BAT_CURRENT: 32.75
+  response: '72E0762420900008320'
+- expected_values:
+    F150_BAT_CURRENT: 33
+  response: '72E0762420900008480'
+- expected_values:
+    F150_BAT_CURRENT: 34.25
+  response: 72E07624209000089C0
