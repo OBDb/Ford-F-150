@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F150_TP_FL: 38.5
   response: '72E056228130302'
+- expected_values:
+    F150_TP_FL: 71.4
+  response: '72E056228130594'
