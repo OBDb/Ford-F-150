@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2203C0
+test_cases:
+- expected_values:
+    F150_MIS_MON_STAT: 0
+  response: 7E8046203C018
+- expected_values:
+    F150_MIS_MON_STAT: 0
+  response: 7E8046203C05F
+- expected_values:
+    F150_MIS_MON_STAT: 0
+  response: 7E8046203C064
+- expected_values:
+    F150_MIS_MON_STAT: 0
+  response: 7E8046203C076
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0BA
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0BD
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0E3
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0E6
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0F1
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0F4

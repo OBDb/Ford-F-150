@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.51879
+  response: 7E80762F4347EF07FF5
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.54783
+  response: 7E80762F4347F317FF7
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.57151
+  response: 7E80762F4347F667FEE
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.72521
+  response: 7E80762F43480BE8002
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.76274
+  response: 7E80762F43481128001
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.79803
+  response: 7E80762F43481617FFD
+- expected_values:
+    F150_AIR_FUEL_RAT: 14.81546
+  response: 7E80762F43481887FF3
+- expected_values:
+    F150_AIR_FUEL_RAT: 15.2198
+  response: 7E80762F4348511800E
+- expected_values:
+    F150_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF822A
+- expected_values:
+    F150_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF826B
