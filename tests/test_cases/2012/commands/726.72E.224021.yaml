@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     F150_NORM_CUM_DCHG_BAT_ON: 15.8
   response: 72E05624021009E
+- expected_values:
+    F150_NORM_CUM_DCHG_BAT_ON: 17.9
+  response: 72E0562402100B3

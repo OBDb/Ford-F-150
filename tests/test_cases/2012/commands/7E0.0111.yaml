@@ -11,8 +11,8 @@ test_cases:
     0111
     7E803411126
 - expected_values:
-    TP: 12.15686
-  response: 7E80341111F
+    TP: 11.76471
+  response: 7E80341111E
 - expected_values:
     TP: 75.29412
   response: 7E8034111C0

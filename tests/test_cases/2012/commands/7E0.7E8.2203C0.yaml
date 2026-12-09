@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203C0
+test_cases:
+- expected_values:
+    F150_MIS_MON_STAT: 0
+  response: 7E8046203C011
+- expected_values:
+    F150_MIS_MON_STAT: 1
+  response: 7E8046203C0FF
