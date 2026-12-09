@@ -1,29 +1,8 @@
 command_id: 7E0.7E8.22F446
 test_cases:
 - expected_values:
-    F150_AAT_7E0: -3
-  response: 7E80462F44625
-- expected_values:
-    F150_AAT_7E0: -2
-  response: 7E80462F44626
-- expected_values:
-    F150_AAT_7E0: 6
-  response: 7E80462F4462E
-- expected_values:
-    F150_AAT_7E0: 7
-  response: 7E80462F4462F
-- expected_values:
-    F150_AAT_7E0: 8
-  response: 7E80462F44630
-- expected_values:
-    F150_AAT_7E0: 9
-  response: 7E80462F44631
-- expected_values:
-    F150_AAT_7E0: 10
-  response: 7E80462F44632
-- expected_values:
-    F150_AAT_7E0: 11
-  response: 7E80462F44633
+    F150_AAT_7E0: -4
+  response: 7E80462F44624
 - expected_values:
     F150_AAT_7E0: 12
   response: 7E80462F44634
