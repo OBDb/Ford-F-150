@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220304
 test_cases:
 - expected_values:
+    F150_CMD_GEN_V: 11.98284
+  response: 7E8056203045FEB
+- expected_values:
     F150_CMD_GEN_V: 14.27107
   response: 7E805620304723C
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     F150_CMD_GEN_V: 14.50873
   response: '7E8056203047423'
+- expected_values:
+    F150_CMD_GEN_V: 14.69124
+  response: '7E8056203047599'

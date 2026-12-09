@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     F150_NORM_CUM_CHG_IGN_ON: 0
   response: 72E0562401E0000
+- expected_values:
+    F150_NORM_CUM_CHG_IGN_ON: 58.4
+  response: 72E0562401E0248
+- expected_values:
+    F150_NORM_CUM_CHG_IGN_ON: 58.5
+  response: 72E0562401E0249
