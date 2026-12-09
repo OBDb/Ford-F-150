@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F150_TP_RRO: 38.4
   response: '72E056228150300'
+- expected_values:
+    F150_TP_RRO: 54.65
+  response: '72E056228150445'

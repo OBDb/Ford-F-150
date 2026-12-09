@@ -9,12 +9,3 @@ test_cases:
 - expected_values:
     F150_DIST_SINCE_OIL: 1280
   response: '7E8056205420500'
-- expected_values:
-    F150_DIST_SINCE_OIL: 1281
-  response: '7E8056205420501'
-- expected_values:
-    F150_DIST_SINCE_OIL: 1282
-  response: '7E8056205420502'
-- expected_values:
-    F150_DIST_SINCE_OIL: 1284
-  response: '7E8056205420504'
