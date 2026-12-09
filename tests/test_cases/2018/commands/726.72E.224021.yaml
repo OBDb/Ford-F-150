@@ -1,0 +1,5 @@
+command_id: 726.72E.224021
+test_cases:
+- expected_values:
+    F150_NORM_CUM_DCHG_BAT_ON: 0
+  response: '72E056240210000'

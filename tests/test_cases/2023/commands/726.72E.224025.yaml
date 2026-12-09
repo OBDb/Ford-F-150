@@ -4,5 +4,8 @@ test_cases:
     F150_BAT_QUIESCENT: 64
   response: '72E056240250850'
 - expected_values:
+    F150_BAT_QUIESCENT: 76
+  response: '72E056240250868'
+- expected_values:
     F150_BAT_QUIESCENT: 117
   response: 72E0562402508BA
