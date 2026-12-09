@@ -3,5 +3,15 @@ test_cases:
 - expected_values:
     F150_TYRE_T: null
   response: |-
-    72E100C62280B6C183F
-    72E21BD026CFF4B3B00
+    72E100C62280B6C183C
+    72E21980276FF4B2700
+- expected_values:
+    F150_TYRE_T: 115
+  response: |-
+    72E100C62280B6C183C
+    72E2198027B9B4BCD00
+- expected_values:
+    F150_TYRE_T: 119
+  response: |-
+    72E100C62280B6C183E
+    72E215402769F4B8E00

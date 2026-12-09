@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    F150_FUEL_T_7E0: 42.34375
+  response: 7E8056204290A96
+- expected_values:
+    F150_FUEL_T_7E0: 42.96875
+  response: 7E8056204290ABE
+- expected_values:
+    F150_FUEL_T_7E0: 43.84375
+  response: 7E8056204290AF6
+- expected_values:
+    F150_FUEL_T_7E0: 44.84375
+  response: 7E8056204290B36
+- expected_values:
+    F150_FUEL_T_7E0: 46.23438
+  response: 7E8056204290B8F
+- expected_values:
+    F150_FUEL_T_7E0: 48.23438
+  response: 7E8056204290C0F
+- expected_values:
+    F150_FUEL_T_7E0: 50
+  response: 7E8056204290C80
+- expected_values:
+    F150_FUEL_T_7E0: 52.07812
+  response: 7E8056204290D05
