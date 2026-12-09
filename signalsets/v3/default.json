@@ -270,7 +270,7 @@
   "signals": [
     {"id": "F150_RO2_V", "path": "Engine", "fmt": { "len": 16, "max": 1, "div": 1024, "unit": "volts" }, "name": "O2 sensor voltage, rear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0370"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0370"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_MAP_HIRES", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "kilopascal" }, "name": "Manifold absolute pressure, high resolution"}
   ]},
@@ -334,7 +334,7 @@
   "signals": [
     {"id": "F150_CL_LC", "path": "Engine", "fmt": { "len": 16, "max": 3.9, "min": -4, "div": 8192, "sign": true, "unit": "scalar" }, "name": "Lambda correction"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03C0"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03C0"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_MIS_MON_STAT", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Misfire monitor status"}
   ]},
@@ -407,11 +407,11 @@
   "signals": [
     {"id": "F150_GEN_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 511.8205, "min": -511.8361, "mul": 781, "div": 50000, "sign": true, "unit": "amps" }, "name": "Generator current"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051D"}, "freq": 5, "dbgfilter": { "to": 2025, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051D"}, "freq": 5, "dbgfilter": { "to": 2023, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0542"}, "freq": 30, "dbgfilter": { "to": 2025, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0542"}, "freq": 30, "dbgfilter": { "to": 2023, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_DIST_SINCE_OIL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since last oil change"}
   ]},
@@ -519,7 +519,7 @@
         }}
     }
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E14"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E14"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_ACT_TQ_CONV_SLIP", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Actual torque converter slip"}
   ]},
@@ -569,7 +569,7 @@
         }}
     }
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E35"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E35"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_DES_TQ_CONV_SLIP", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Desired torque converter slip"}
   ]},
@@ -645,7 +645,7 @@
   "signals": [
     {"id": "F150_DIST_DTC_CLR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since DTC clear", "suggestedMetric": "distanceSinceDTCsCleared"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F434"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F434"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_AIR_FUEL_RAT", "path": "Fuel", "fmt": { "len": 16, "max": 29.2801, "mul": 0.000446787, "unit": "scalar" }, "name": "Air/fuel ratio"}
   ]},
@@ -665,7 +665,7 @@
   "signals": [
     {"id": "F150_AAT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F45E"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F45E"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "F150_ENG_FUEL_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 3276.75, "div": 20, "unit": "liters" }, "name": "Engine fuel rate"}
   ]},
