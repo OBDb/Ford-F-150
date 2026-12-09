@@ -1,0 +1,8 @@
+command_id: 726.72E.2240D1
+test_cases:
+- expected_values:
+    F150_AUX_12V_BAT_CTRL: 0
+  response: 72E046240D100
+- expected_values:
+    F150_AUX_12V_BAT_CTRL: 1
+  response: 72E046240D101
