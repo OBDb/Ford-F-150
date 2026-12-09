@@ -1,0 +1,17 @@
+command_id: 760.768.222823
+test_cases:
+- expected_values:
+    F150_BRK_PDL_PCT: 0
+  response: '768056228230000'
+- expected_values:
+    F150_BRK_PDL_PCT: 2.36
+  response: 7680562282300EC
+- expected_values:
+    F150_BRK_PDL_PCT: 3.16
+  response: 76805622823013C
+- expected_values:
+    F150_BRK_PDL_PCT: 3.31
+  response: 76805622823014B
+- expected_values:
+    F150_BRK_PDL_PCT: 3.34
+  response: 76805622823014E
