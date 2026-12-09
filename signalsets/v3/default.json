@@ -69,7 +69,7 @@
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4028"}, "freq": 10, "filter": { "from": 2009 }, "dbgfilter": { "to": 2010, "from": 2027 },
   "signals": [
-    {"id": "F150_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge"}
+    {"id": "F150_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 10, "filter": { "from": 2009, "to": 2020 }, "dbgfilter": { "to": 2010 },
   "signals": [
