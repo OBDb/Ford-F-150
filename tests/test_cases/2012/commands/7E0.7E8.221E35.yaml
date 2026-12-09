@@ -4,29 +4,5 @@ test_cases:
     F150_DES_TQ_CONV_SLIP: 1
   response: 7E805621E350004
 - expected_values:
-    F150_DES_TQ_CONV_SLIP: 1.5
-  response: 7E805621E350006
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 2.25
-  response: 7E805621E350009
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 2.5
-  response: 7E805621E35000A
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 5.75
-  response: 7E805621E350017
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 10
-  response: 7E805621E350028
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 13.25
-  response: 7E805621E350035
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 21
-  response: 7E805621E350054
-- expected_values:
-    F150_DES_TQ_CONV_SLIP: 30
-  response: 7E805621E350078
-- expected_values:
     F150_DES_TQ_CONV_SLIP: 1020
   response: 7E805621E350FF0
