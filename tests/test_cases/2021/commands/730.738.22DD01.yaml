@@ -1,0 +1,17 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    F150_ODO_PSCM: 161984
+  response: 7380662DD010278C0
+- expected_values:
+    F150_ODO_PSCM: 161986
+  response: 7380662DD010278C2
+- expected_values:
+    F150_ODO_PSCM: 161988
+  response: 7380662DD010278C4
+- expected_values:
+    F150_ODO_PSCM: 161990
+  response: 7380662DD010278C6
+- expected_values:
+    F150_ODO_PSCM: 161992
+  response: 7380662DD010278C8
