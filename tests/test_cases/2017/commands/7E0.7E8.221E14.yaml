@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221E14
+test_cases:
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 6.5
+  response: 7E805621E14001A
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 15.25
+  response: 7E805621E14003D
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 169.25
+  response: 7E805621E1402A5
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 228
+  response: 7E805621E140390
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 297.75
+  response: 7E805621E1404A7
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 327.25
+  response: 7E805621E14051D
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 572
+  response: 7E805621E1408F0
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 581.75
+  response: 7E805621E140917
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 585.75
+  response: 7E805621E140927
+- expected_values:
+    F150_ACT_TQ_CONV_SLIP: 591
+  response: 7E805621E14093C
