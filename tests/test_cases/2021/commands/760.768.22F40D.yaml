@@ -1,0 +1,17 @@
+command_id: 760.768.22F40D
+test_cases:
+- expected_values:
+    F150_VSS_760: 37
+  response: 7680462F40D25
+- expected_values:
+    F150_VSS_760: 40
+  response: 7680462F40D28
+- expected_values:
+    F150_VSS_760: 79
+  response: 7680462F40D4F
+- expected_values:
+    F150_VSS_760: 133
+  response: 7680462F40D85
+- expected_values:
+    F150_VSS_760: 134
+  response: 7680462F40D86
