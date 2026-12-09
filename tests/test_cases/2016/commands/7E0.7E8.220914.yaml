@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    F150_APP1_V: 0.77148
+  response: '7E8056209140316'
+- expected_values:
+    F150_APP1_V: 0.77539
+  response: 7E805620914031A
+- expected_values:
+    F150_APP1_V: 0.77832
+  response: 7E805620914031D
+- expected_values:
+    F150_APP1_V: 0.83887
+  response: 7E805620914035B
+- expected_values:
+    F150_APP1_V: 0.93359
+  response: 7E80562091403BC
+- expected_values:
+    F150_APP1_V: 0.93848
+  response: 7E80562091403C1
+- expected_values:
+    F150_APP1_V: 1.15332
+  response: 7E805620914049D
+- expected_values:
+    F150_APP1_V: 1.22852
+  response: 7E80562091404EA
+- expected_values:
+    F150_APP1_V: 1.76367
+  response: 7E805620914070E
