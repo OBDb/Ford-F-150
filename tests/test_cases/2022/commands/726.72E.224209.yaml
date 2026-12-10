@@ -1,6 +1,9 @@
 command_id: 726.72E.224209
 test_cases:
 - expected_values:
+    F150_BAT_CURRENT: 42.5
+  response: 72E076242090000AA20
+- expected_values:
     F150_BAT_CURRENT: -99
   response: 72E07624209FFFE7440
 - expected_values:

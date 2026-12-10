@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     F150_ODO_PSCM: 63591
   response: 7380662DD0100F867
+- expected_values:
+    F150_ODO_PSCM: 117425
+  response: 7380662DD0101CAB1
