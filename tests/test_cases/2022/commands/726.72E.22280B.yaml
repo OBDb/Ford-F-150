@@ -1,6 +1,11 @@
 command_id: 726.72E.22280B
 test_cases:
 - expected_values:
+    F150_TYRE_T: 14
+  response: |-
+    72E100C62280B6034A4
+    72E216102C63646B300
+- expected_values:
     F150_TYRE_T: 10
   response: |-
     72E100C62280B603DE9
