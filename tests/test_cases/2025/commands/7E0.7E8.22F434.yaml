@@ -10,8 +10,8 @@ test_cases:
     F150_AIR_FUEL_RAT: 14.18236
   response: 7E80762F4347BFF7FEC
 - expected_values:
-    F150_AIR_FUEL_RAT: 14.56928
-  response: 7E80762F4347F617FFF
+    F150_AIR_FUEL_RAT: 14.36107
+  response: 7E80762F4347D8F7FFF
 - expected_values:
     F150_AIR_FUEL_RAT: 14.78552
   response: 7E80762F43481458000

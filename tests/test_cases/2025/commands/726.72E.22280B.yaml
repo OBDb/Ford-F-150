@@ -16,6 +16,11 @@ test_cases:
     72E100C62280B636A91
     72E210A0253670523CC
 - expected_values:
+    F150_TYRE_T: 69
+  response: |-
+    72E100C62280B636A91
+    72E210A026C6D466FCC
+- expected_values:
     F150_TYRE_T: 70
   response: |-
     72E100C62280B636A91
@@ -40,11 +45,6 @@ test_cases:
   response: |-
     72E100C62280B636A91
     72E219602586505AECC
-- expected_values:
-    F150_TYRE_T: 70
-  response: |-
-    72E100C62280B636A91
-    72E2196027B6E46FFCC
 - expected_values:
     F150_TYRE_T: 110
   response: |-

@@ -4,8 +4,8 @@ test_cases:
     F150_VEH_BAT_B_CURRENT: 0
   response: 72E0562423C0000
 - expected_values:
-    F150_VEH_BAT_B_CURRENT: 7.9375
-  response: 72E0562423C00FE
-- expected_values:
     F150_VEH_BAT_B_CURRENT: -7.25
   response: 72E0562423CFF18
+- expected_values:
+    F150_VEH_BAT_B_CURRENT: -0.03125
+  response: 72E0562423CFFFF
