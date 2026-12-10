@@ -4,8 +4,8 @@ test_cases:
     F150_MAP_HIRES: 21.5
   response: '7E8056203700056'
 - expected_values:
-    F150_MAP_HIRES: 63.25
-  response: 7E80562037000FD
+    F150_MAP_HIRES: 63.75
+  response: 7E80562037000FF
 - expected_values:
     F150_MAP_HIRES: 64.25
   response: '7E8056203700101'
