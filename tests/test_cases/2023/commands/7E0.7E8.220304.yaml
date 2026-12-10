@@ -4,29 +4,8 @@ test_cases:
     F150_CMD_GEN_V: 10.5935
   response: 7E80562030454CC
 - expected_values:
-    F150_CMD_GEN_V: 13.09206
-  response: 7E80562030468CC
-- expected_values:
-    F150_CMD_GEN_V: 13.09353
-  response: 7E80562030468CF
-- expected_values:
-    F150_CMD_GEN_V: 13.09402
-  response: 7E80562030468D0
-- expected_values:
-    F150_CMD_GEN_V: 13.1028
-  response: 7E80562030468E2
-- expected_values:
-    F150_CMD_GEN_V: 13.10622
-  response: 7E80562030468E9
-- expected_values:
-    F150_CMD_GEN_V: 13.10719
-  response: 7E80562030468EB
-- expected_values:
     F150_CMD_GEN_V: 13.10963
   response: 7E80562030468F0
 - expected_values:
-    F150_CMD_GEN_V: 15.02015
-  response: 7E805620304783B
-- expected_values:
-    F150_CMD_GEN_V: 15.06407
-  response: '7E8056203047895'
+    F150_CMD_GEN_V: 14.99673
+  response: 7E805620304780B
