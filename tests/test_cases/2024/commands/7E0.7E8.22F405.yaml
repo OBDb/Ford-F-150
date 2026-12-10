@@ -3,3 +3,30 @@ test_cases:
 - expected_values:
     F150_CYL_HEAD_T_7E0_2: 15
   response: 7E80462F40537
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 58
+  response: 7E80462F40562
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 59
+  response: 7E80462F40563
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 60
+  response: 7E80462F40564
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 62
+  response: 7E80462F40566
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 64
+  response: 7E80462F40568
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 70
+  response: 7E80462F4056E
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 72
+  response: 7E80462F40570
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 73
+  response: 7E80462F40571
+- expected_values:
+    F150_CYL_HEAD_T_7E0_2: 74
+  response: 7E80462F40572

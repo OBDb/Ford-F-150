@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220542
 test_cases:
 - expected_values:
-    F150_DIST_SINCE_OIL: 1278
-  response: 7E80562054204FE
+    F150_DIST_SINCE_OIL: 343
+  response: '7E8056205420157'
 - expected_values:
     F150_DIST_SINCE_OIL: 1279
   response: 7E80562054204FF

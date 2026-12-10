@@ -20,3 +20,33 @@ test_cases:
   response: |-
     72E100C62280B63138D
     72E21A403023546CCCC
+- expected_values:
+    F150_TYRE_T: 57
+  response: |-
+    72E100C62280B632356
+    72E219E028A61467BCC
+- expected_values:
+    F150_TYRE_T: 58
+  response: |-
+    72E100C62280B632356
+    72E219E028F62467DCC
+- expected_values:
+    F150_TYRE_T: 57
+  response: |-
+    72E100C62280B6323A3
+    72E2140029961466DCC
+- expected_values:
+    F150_TYRE_T: 59
+  response: |-
+    72E100C62280B6323A3
+    72E2140029963466FCC
+- expected_values:
+    F150_TYRE_T: 56
+  response: |-
+    72E100C62280B6323D3
+    72E215102856046A9CC
+- expected_values:
+    F150_TYRE_T: 58
+  response: |-
+    72E100C62280B6323D3
+    72E218C02996246EACC
