@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     F150_FUEL_T_7E0: 15.54688
   response: 7E80562042903E3
+- expected_values:
+    F150_FUEL_T_7E0: 69.23438
+  response: 7E805620429114F
+- expected_values:
+    F150_FUEL_T_7E0: 69.4375
+  response: 7E805620429115C
+- expected_values:
+    F150_FUEL_T_7E0: 69.64062
+  response: '7E8056204291169'
+- expected_values:
+    F150_FUEL_T_7E0: 69.84375
+  response: '7E8056204291176'
+- expected_values:
+    F150_FUEL_T_7E0: 70.04688
+  response: '7E8056204291183'

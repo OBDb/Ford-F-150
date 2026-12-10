@@ -1,5 +1,8 @@
 command_id: 726.72E.224025
 test_cases:
 - expected_values:
+    F150_BAT_QUIESCENT: 37
+  response: 72E05624025081A
+- expected_values:
     F150_BAT_QUIESCENT: 43
   response: '72E056240250826'

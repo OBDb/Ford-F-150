@@ -4,11 +4,8 @@ test_cases:
     F150_BCM_STEER_ANG_ACT: -517.5
   response: 768056233020A41
 - expected_values:
-    F150_BCM_STEER_ANG_ACT: -55.3
-  response: 768056233021C4F
-- expected_values:
-    F150_BCM_STEER_ANG_ACT: -1.3
-  response: 768056233021E6B
+    F150_BCM_STEER_ANG_ACT: 13.6
+  response: 768056233021F00
 - expected_values:
     F150_BCM_STEER_ANG_ACT: 5773
   response: 76805623302FFFF

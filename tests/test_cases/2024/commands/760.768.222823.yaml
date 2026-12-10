@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     F150_BRK_PDL_PCT: 0
   response: '768056228230000'
+- expected_values:
+    F150_BRK_PDL_PCT: 3.01
+  response: 76805622823012D

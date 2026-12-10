@@ -4,5 +4,29 @@ test_cases:
     F150_VSS_760: 0
   response: 7680462F40D00
 - expected_values:
+    F150_VSS_760: 14
+  response: 7680462F40D0E
+- expected_values:
+    F150_VSS_760: 17
+  response: 7680462F40D11
+- expected_values:
+    F150_VSS_760: 26
+  response: 7680462F40D1A
+- expected_values:
+    F150_VSS_760: 28
+  response: 7680462F40D1C
+- expected_values:
     F150_VSS_760: 42
   response: 7680462F40D2A
+- expected_values:
+    F150_VSS_760: 49
+  response: 7680462F40D31
+- expected_values:
+    F150_VSS_760: 58
+  response: 7680462F40D3A
+- expected_values:
+    F150_VSS_760: 59
+  response: 7680462F40D3B
+- expected_values:
+    F150_VSS_760: 60
+  response: 7680462F40D3C
