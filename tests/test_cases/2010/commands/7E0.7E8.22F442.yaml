@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    F150_BAT_V_7E0: 13.947
-  response: 7E80562F442367B
+    F150_BAT_V_7E0: 13.896
+  response: 7E80562F4423648
 - expected_values:
     F150_BAT_V_7E0: 14.075
   response: 7E80562F44236FB
