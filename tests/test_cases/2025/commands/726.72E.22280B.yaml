@@ -1,0 +1,52 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    F150_TYRE_T: 63
+  response: |-
+    72E100C62280B6012C1
+    72E215F02C16746A4CC
+- expected_values:
+    F150_TYRE_T: 66
+  response: |-
+    72E100C62280B6336A1
+    72E211202946A4B5DCC
+- expected_values:
+    F150_TYRE_T: 63
+  response: |-
+    72E100C62280B636A91
+    72E210A0253670523CC
+- expected_values:
+    F150_TYRE_T: 70
+  response: |-
+    72E100C62280B636A91
+    72E210A026C6E4670CC
+- expected_values:
+    F150_TYRE_T: 71
+  response: |-
+    72E100C62280B636A91
+    72E210A026C6F4671CC
+- expected_values:
+    F150_TYRE_T: 72
+  response: |-
+    72E100C62280B636A91
+    72E210A0271704673CC
+- expected_values:
+    F150_TYRE_T: 70
+  response: |-
+    72E100C62280B636A91
+    72E215C02806E46C6CC
+- expected_values:
+    F150_TYRE_T: 61
+  response: |-
+    72E100C62280B636A91
+    72E219602586505AECC
+- expected_values:
+    F150_TYRE_T: 70
+  response: |-
+    72E100C62280B636A91
+    72E2196027B6E46FFCC
+- expected_values:
+    F150_TYRE_T: 110
+  response: |-
+    72E100C62280B636AA6
+    72E2146028F964BF5CC
