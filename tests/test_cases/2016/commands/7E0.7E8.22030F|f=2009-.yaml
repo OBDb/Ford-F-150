@@ -34,5 +34,5 @@ test_cases:
     7E80341057B
     7E804410C0FE2
 - expected_values:
-    F150_CL: 1.13925
-  response: 7E80562030F91D3
+    F150_CL: 1.14163
+  response: 7E80562030F9221
