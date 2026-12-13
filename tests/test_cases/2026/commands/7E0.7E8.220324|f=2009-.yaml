@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F150_HPFP_V: 1.29032
   response: '7E8056203240108'
+- expected_values:
+    F150_HPFP_V: 4.11535
+  response: 7E805620324034A
