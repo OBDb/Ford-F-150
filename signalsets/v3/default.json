@@ -314,7 +314,7 @@
   "signals": [
     {"id": "F150_TRQ_CTRL_REQ", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Torque request"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03B9"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03B9"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020], "from": 2027 },
   "signals": [
     {"id": "F150_FAN_SPD_DES", "path": "Movement", "fmt": { "len": 16, "max": 100, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Fan speed, desired"}
   ]},
@@ -379,7 +379,7 @@
   "signals": [
     {"id": "F150_BPV_OPEN", "path": "Engine", "fmt": { "len": 8, "max": 1, "div": 255, "unit": "scalar" }, "name": "Bypass valve"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0429"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2020], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0429"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2020], "from": 2027 },
   "signals": [
     {"id": "F150_FUEL_T_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Fuel temperature a"}
   ]},

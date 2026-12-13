@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203B9
+test_cases:
+- expected_values:
+    F150_FAN_SPD_DES: 7.99878
+  response: 7E8056203B90A3D
+- expected_values:
+    F150_FAN_SPD_DES: 25.04616
+  response: 7E8056203B9200F
+- expected_values:
+    F150_FAN_SPD_DES: 43.51873
+  response: 7E8056203B937B4
+- expected_values:
+    F150_FAN_SPD_DES: 43.74456
+  response: 7E8056203B937FE
