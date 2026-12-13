@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F150_CMD_GEN_V: 14.20714
   response: 7E80562030471B9
+- expected_values:
+    F150_CMD_GEN_V: 14.98794
+  response: 7E80562030477F9
