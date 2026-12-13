@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22030F|f=2009-
 test_cases:
 - expected_values:
-    F150_CL: 0.78668
-  response: 7E80562030F64B2
+    F150_CL: 0.73758
+  response: 7E80562030F5E69
 - expected_values:
     F150_CL: 0.98434
   response: 7E80562030F7DFF
