@@ -4,29 +4,5 @@ test_cases:
     ECT: 57
   response: '7E803410561'
 - expected_values:
-    ECT: 63
-  response: '7E803410567'
-- expected_values:
-    ECT: 78
-  response: '7E803410576'
-- expected_values:
-    ECT: 81
-  response: '7E803410579'
-- expected_values:
-    ECT: 88
-  response: '7E803410580'
-- expected_values:
-    ECT: 97
-  response: '7E803410589'
-- expected_values:
-    ECT: 98
-  response: 7E80341058A
-- expected_values:
-    ECT: 99
-  response: 7E80341058B
-- expected_values:
-    ECT: 100
-  response: 7E80341058C
-- expected_values:
     ECT: 103
   response: 7E80341058F

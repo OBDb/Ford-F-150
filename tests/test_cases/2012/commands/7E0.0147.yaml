@@ -16,5 +16,8 @@ test_cases:
     TP_B: 21.96078
   response: '7E803414738'
 - expected_values:
+    TP_B: 22.35294
+  response: '7E803414739'
+- expected_values:
     TP_B: 23.92157
   response: 7E80341473D

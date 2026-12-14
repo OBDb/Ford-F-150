@@ -110,7 +110,7 @@
   "signals": [
     {"id": "F150_STEER_SHFT_TQ", "path": "Engine", "fmt": { "len": 8, "max": 12.8, "min": -12.7, "div": 10, "add": -12.7, "unit": "newtonMeters" }, "name": "Steering shaft torque"}
   ]},
-{ "hdr": "730", "rax": "738", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2027 },
+{ "hdr": "730", "rax": "738", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "from": 2027 },
   "signals": [
     {"id": "F150_ODO_PSCM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, power steering module"}
   ]},
@@ -182,7 +182,7 @@
   "signals": [
     {"id": "F150_CC_TGT_VSS", "path": "Cruise control", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Target speed, raw", "description": "Signed 16-bit value from the cruise control module. Replies do not read as the speed of the vehicle ahead: a truck doing 3 km/h reads the equivalent of -61 km/h."}
   ]},
-{ "hdr": "764", "rax": "76C", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2020, "years": [2025], "from": 2027 },
+{ "hdr": "764", "rax": "76C", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2025], "from": 2027 },
   "signals": [
     {"id": "F150_ODO_FSM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, forward sensing module"}
   ]},
