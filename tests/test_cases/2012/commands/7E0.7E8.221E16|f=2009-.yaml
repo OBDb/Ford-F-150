@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221E16|f=2009-
 test_cases:
 - expected_values:
-    F150_AXLE_GEAR_RATIO_MEAS: 0.69092
-  response: 7E805621E160B0E
+    F150_AXLE_GEAR_RATIO_MEAS: 0.69043
+  response: 7E805621E160B0C
 - expected_values:
     F150_AXLE_GEAR_RATIO_MEAS: 0.86841
   response: 7E805621E160DE5
