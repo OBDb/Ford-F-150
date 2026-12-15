@@ -45,3 +45,8 @@ test_cases:
   response: |-
     72E100C62280B34E056
     72E216002BC00465C00
+- expected_values:
+    F150_TYRE_T: 23
+  response: |-
+    72E100C62280B35079C
+    72E213D02F83F464200

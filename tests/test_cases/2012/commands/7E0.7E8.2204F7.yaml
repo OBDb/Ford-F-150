@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2204F7
 test_cases:
 - expected_values:
-    F150_GEN_CURRENT: 31.64612
-  response: 7E8056204F707EA
+    F150_GEN_CURRENT: 22.13354
+  response: 7E8056204F70589
 - expected_values:
     F150_GEN_CURRENT: 36.09782
   response: 7E8056204F70907
