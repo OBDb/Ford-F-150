@@ -10,5 +10,5 @@ test_cases:
     F150_CAT_TEMP: 420.9
   response: 7E80562F43C1201
 - expected_values:
-    F150_CAT_TEMP: 582.4
-  response: 7E80562F43C1850
+    F150_CAT_TEMP: 752.2
+  response: 7E80562F43C1EF2
