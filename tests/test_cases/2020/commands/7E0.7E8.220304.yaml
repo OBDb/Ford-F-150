@@ -4,8 +4,17 @@ test_cases:
     F150_CMD_GEN_V: 12.85099
   response: 7E80562030466DE
 - expected_values:
+    F150_CMD_GEN_V: 12.88466
+  response: '7E8056203046723'
+- expected_values:
+    F150_CMD_GEN_V: 12.90077
+  response: '7E8056203046744'
+- expected_values:
     F150_CMD_GEN_V: 13.542
   response: 7E8056203046C66
 - expected_values:
     F150_CMD_GEN_V: 14.43846
   response: '7E8056203047393'
+- expected_values:
+    F150_CMD_GEN_V: 14.53996
+  response: '7E8056203047463'
