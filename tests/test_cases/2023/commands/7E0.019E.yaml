@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     EXH_RATE: 27.6
   response: 7E804419E008A
+- expected_values:
+    EXH_RATE: 257
+  response: 7E804419E0505
+- expected_values:
+    EXH_RATE: 345.6
+  response: 7E804419E06C0
+- expected_values:
+    EXH_RATE: 475.4
+  response: 7E804419E0949
+- expected_values:
+    EXH_RATE: 614
+  response: 7E804419E0BFE

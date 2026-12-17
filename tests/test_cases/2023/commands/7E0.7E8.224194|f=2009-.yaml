@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224194|f=2009-
 test_cases:
 - expected_values:
-    F150_DTE: 25.1
-  response: 7E80562419400FB
+    F150_DTE: 23.9
+  response: 7E80562419400EF
 - expected_values:
     F150_DTE: 25.6
   response: '7E8056241940100'
