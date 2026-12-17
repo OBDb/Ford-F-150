@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     F150_FSM_AUTOMATIC: 0.1
   response: 76C0562A2200001
+- expected_values:
+    F150_FSM_AUTOMATIC: 0.2
+  response: 76C0562A2200002
