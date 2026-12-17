@@ -35,7 +35,7 @@ test_cases:
 - expected_values:
     F150_TOT: 2.9375
   response: |-
-    7EE05621E1C000F
+    7EE05621E1C0009
     7EF05621E1C002F
 - expected_values:
     F150_TOT: 3.3125
