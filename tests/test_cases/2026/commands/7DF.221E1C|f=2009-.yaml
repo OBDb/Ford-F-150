@@ -1,8 +1,8 @@
 command_id: 7DF.221E1C|f=2009-
 test_cases:
 - expected_values:
-    F150_TOT: 7.25
-  response: 7E805621E1C0074
+    F150_TOT: 4.4375
+  response: 7E805621E1C0047
 - expected_values:
     F150_TOT: 28
   response: |-
