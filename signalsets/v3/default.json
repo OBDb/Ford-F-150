@@ -47,19 +47,19 @@
   "signals": [
     {"id": "F150_TP_RLI", "path": "Tires", "fmt": { "len": 16, "max": 150, "div": 20, "nullmax": 150, "unit": "psi" }, "name": "Tire pressure, rear left inner"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "401E"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015, 2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "401E"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015], "from": 2027 },
   "signals": [
     {"id": "F150_NORM_CUM_CHG_IGN_ON", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "scalar" }, "name": "Normalized cumulative charge when ignition is on"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "4021"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015, 2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "4021"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015], "from": 2027 },
   "signals": [
     {"id": "F150_NORM_CUM_DCHG_BAT_ON", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "scalar" }, "name": "Normalized cumulative discharge from battery with engine on"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "4025"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "4025"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_BAT_QUIESCENT", "path": "Battery", "fmt": { "len": 16, "max": 31767.5, "min": -1000, "div": 2, "add": -1000, "unit": "milliamps" }, "name": "Battery quiescent current, low range"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "4026"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015, 2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "4026"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015], "from": 2027 },
   "signals": [
     {"id": "F150_NORM_CUM_DCHG_BAT_OFF", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "scalar" }, "name": "Normalized cumulative discharge from battery with engine off"}
   ]},
@@ -75,11 +75,11 @@
   "signals": [
     {"id": "F150_BATT_TEMP", "path": "Battery", "fmt": { "len": 8, "max": 100, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery temperature"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "40D1"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015, 2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "40D1"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015], "from": 2027 },
   "signals": [
     {"id": "F150_AUX_12V_BAT_CTRL", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Aux 12V battery control mode"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "41A9"}, "freq": 5, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "41A9"}, "freq": 5, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_BAT_CURRENT_TOO_HIGH", "path": "Battery", "fmt": {"bix": 2,  "len": 1, "max": 1, "unit": "offon" }, "name": "Battery current too high for start/stop"},
     {"id": "F150_BAT_V_TOO_LOW_START",  "path": "Battery", "fmt": {"bix": 3,  "len": 1, "max": 1, "unit": "offon" }, "name": "Battery voltage too low for start/stop"},
@@ -90,19 +90,19 @@
     {"id": "F150_BAT_T_TOO_LOW_AUTO",   "path": "Battery", "fmt": {"bix": 13, "len": 1, "max": 1, "unit": "offon" }, "name": "Battery temperature too low for auto stop"},
     {"id": "F150_BAT_REFRESH_CYCLE",    "path": "Battery", "fmt": {"bix": 14, "len": 1, "max": 1, "unit": "offon" }, "name": "Battery refresh cycle in progress for start/stop"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "41E8"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "41E8"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_VEH_BAT_B_V", "path": "Battery", "fmt": { "len": 8, "max": 18.75, "min": 6, "div": 20, "add": 6, "unit": "volts" }, "name": "Vehicle battery b voltage"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "4209"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "4209"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_BAT_CURRENT", "path": "Battery", "fmt": { "len": 24, "max": 2097151.75, "min": -2097152, "div": 4, "sign": true, "unit": "amps" }, "name": "Battery current, predicted"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "420A"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "420A"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_BAT_ST_DETECTION", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Battery state detection status"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "423C"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2020], "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "423C"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
     {"id": "F150_VEH_BAT_B_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1023.96, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "Second battery current"}
   ]},

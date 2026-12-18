@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     F150_AC_P_7E0: 0
   response: 7E80762FD1800004FE5
+- expected_values:
+    F150_AC_P_7E0: 0
+  response: 7E80762FD18000204C3
+- expected_values:
+    F150_AC_P_7E0: 0
+  response: 7E80762FD18000204FF
+- expected_values:
+    F150_AC_P_7E0: 0
+  response: 7E80762FD180002071B

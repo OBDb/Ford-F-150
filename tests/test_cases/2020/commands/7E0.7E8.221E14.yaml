@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221E14
 test_cases:
 - expected_values:
-    F150_ACT_TQ_CONV_SLIP: 2
-  response: 7E805621E140008
+    F150_ACT_TQ_CONV_SLIP: 0
+  response: 7E805621E140000
 - expected_values:
-    F150_ACT_TQ_CONV_SLIP: 573.75
-  response: 7E805621E1408F7
+    F150_ACT_TQ_CONV_SLIP: -47.5
+  response: 7E805621E14FF42
 - expected_values:
-    F150_ACT_TQ_CONV_SLIP: -41.75
-  response: 7E805621E14FF59
+    F150_ACT_TQ_CONV_SLIP: -0.25
+  response: 7E805621E14FFFF
