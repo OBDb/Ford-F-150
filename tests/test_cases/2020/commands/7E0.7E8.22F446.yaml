@@ -4,16 +4,10 @@ test_cases:
     F150_AAT_7E0: 13
   response: 7E80462F44635
 - expected_values:
-    F150_AAT_7E0: 14
-  response: 7E80462F44636
-- expected_values:
-    F150_AAT_7E0: 15
-  response: 7E80462F44637
-- expected_values:
     F150_AAT_7E0: 15
   response: |-
     7E80462F44637
     OK
 - expected_values:
-    F150_AAT_7E0: 16
-  response: 7E80462F44638
+    F150_AAT_7E0: 24
+  response: 7E80462F44640
