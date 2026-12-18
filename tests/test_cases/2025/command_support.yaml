@@ -52,6 +52,7 @@ supported_commands_by_ecu:
   - 764.76C.22A224|f=2009-:F150_CC_TGT_VSS
   - 764.76C.22DD01:F150_ODO_FSM
   "7DF":
+  - 7DF.0104
   - 7DF.0111
   - 7DF.0131
   - 7DF.0134
