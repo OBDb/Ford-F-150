@@ -29,6 +29,7 @@ supported_commands_by_ecu:
   - 7DF.012F
   - 7DF.0131
   - 7DF.0134
+  - 7DF.0143
   - 7DF.0144
   - 7DF.0146
   - 7DF.221E12
@@ -319,7 +320,6 @@ unsupported_commands_by_ecu:
   - 764.76C.22A224|f=2009-:F150_CC_TGT_VSS
   - 764.76C.22DD01:F150_ODO_FSM
   "7DF":
-  - 7DF.0143
   - 7DF.220519
   - 7DF.221310
   - 7DF.22402A
@@ -349,6 +349,9 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.22F422
   - 7E0.7E8.22F45E:F150_ENG_FUEL_RATE
   - 7E0.7E8.22F4A6
+  "7E1":
+  - 7E1.7E9.0105
+  - 7E1.7E9.0131
   "7E2":
   - 7E2.7EA.22DD04
   - 7E2.7EA.22DD05
