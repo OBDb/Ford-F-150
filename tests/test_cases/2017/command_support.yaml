@@ -305,6 +305,7 @@ unsupported_commands_by_ecu:
   - 7DF.221310
   - 7DF.22F45C
   "7E0":
+  - 7E0.010F:IAT
   - 7E0.7E8.220370:F150_MAP_HIRES
   - 7E0.7E8.2203A7
   - 7E0.7E8.22051D:F150_CYL_HEAD_T
@@ -330,6 +331,7 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.22F4A6
   - 7E0.7E8.22F4A6|f=2015-:F150_PCM_VEH_ODO
   "7E1":
+  - 7E1.7E9.010F
   - 7E1.7E9.0131
   "7E2":
   - 7E2.7EA.22DD04
