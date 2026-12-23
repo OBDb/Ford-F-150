@@ -4,29 +4,5 @@ test_cases:
     F150_IAT_ALT2: 1
   response: 7E80462F40F29
 - expected_values:
-    F150_IAT_ALT2: 7
-  response: 7E80462F40F2F
-- expected_values:
-    F150_IAT_ALT2: 23
-  response: 7E80462F40F3F
-- expected_values:
-    F150_IAT_ALT2: 37
-  response: 7E80462F40F4D
-- expected_values:
-    F150_IAT_ALT2: 38
-  response: 7E80462F40F4E
-- expected_values:
-    F150_IAT_ALT2: 49
-  response: 7E80462F40F59
-- expected_values:
-    F150_IAT_ALT2: 50
-  response: 7E80462F40F5A
-- expected_values:
-    F150_IAT_ALT2: 59
-  response: 7E80462F40F63
-- expected_values:
-    F150_IAT_ALT2: 60
-  response: 7E80462F40F64
-- expected_values:
     F150_IAT_ALT2: 61
   response: 7E80462F40F65

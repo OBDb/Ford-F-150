@@ -13,6 +13,9 @@ test_cases:
     F150_OAR: -0.3363
   response: 7E8056203E8EA7A
 - expected_values:
+    F150_OAR: -0.32281
+  response: 7E8056203E8EB57
+- expected_values:
     F150_OAR: -0.26562
   response: 7E8056203E8EF00
 - expected_values:

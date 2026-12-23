@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     F150_DIST_SINCE_OIL: 1478
   response: 7E80562054205C6
+- expected_values:
+    F150_DIST_SINCE_OIL: 11184
+  response: 7E8056205422BB0
