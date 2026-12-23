@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     F150_BAT_CURRENT: 64.25
   response: '72E0762420900010100'
+- expected_values:
+    F150_BAT_CURRENT: -85.5
+  response: 72E07624209FFFEAA20

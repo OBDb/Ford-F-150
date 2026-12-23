@@ -97,6 +97,7 @@ supported_commands_by_ecu:
   - 7E0.0108:SHRTFT2,SHRTFT4
   - 7E0.010C:RPM
   - 7E0.010D:VSS
+  - 7E0.010F:IAT
   - 7E0.0111:TP
   - 7E0.011C:OBDSUP
   - 7E0.011F:RUNTM
@@ -305,7 +306,6 @@ unsupported_commands_by_ecu:
   - 7DF.221310
   - 7DF.22F45C
   "7E0":
-  - 7E0.010F:IAT
   - 7E0.7E8.220370:F150_MAP_HIRES
   - 7E0.7E8.2203A7
   - 7E0.7E8.22051D:F150_CYL_HEAD_T
