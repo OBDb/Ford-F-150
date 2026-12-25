@@ -4,5 +4,5 @@ test_cases:
     F150_MAP: 3.04582
   response: 7E80462F40B15
 - expected_values:
-    F150_MAP: 28.42763
-  response: 7E80462F40BC4
+    F150_MAP: 31.90857
+  response: 7E80462F40BDC
