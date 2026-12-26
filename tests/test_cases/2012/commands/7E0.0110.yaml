@@ -10,5 +10,5 @@ test_cases:
     MAF: 23.1
   response: '7E80441100906'
 - expected_values:
-    MAF: 47.76
-  response: 7E804411012A8
+    MAF: 47.15
+  response: 7E8044110126B
