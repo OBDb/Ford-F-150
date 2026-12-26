@@ -1,11 +1,11 @@
 command_id: 726.72E.222815|f=2009-
 test_cases:
 - expected_values:
-    F150_TP_RRO: 30.45
-  response: '72E 05 62 28 15 02 61 '
+    F150_TP_RRO: 30.2
+  response: '72E 05 62 28 15 02 5C '
 - expected_values:
-    F150_TP_RRO: 33.2
-  response: '72E 05 62 28 15 02 98 '
+    F150_TP_RRO: 31.2
+  response: '72E 05 62 28 15 02 70 '
 - expected_values:
     F150_TP_RRO: 37.9
   response: '72E 05 62 28 15 02 F6 '
