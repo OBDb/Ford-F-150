@@ -21,8 +21,9 @@ If you encounter any issues or would like to discuss improvements, please feel f
 
 ## Get in touch
 
-Clutch Engineering sponsors the OBDb. To work on the OBDb or use its data, register by
-email at obdb@clutch.engineering:
+The OBDb is sponsored by Clutch Engineering, the maker of
+[Pelican](https://pelican.clutch.engineering). To work on the OBDb or use its data,
+register by email at obdb@clutch.engineering:
 
 - Say who you are, what you're building and which vehicles it covers. For a product,
   please write before the launch.
