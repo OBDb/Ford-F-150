@@ -240,7 +240,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0334"}, "freq": 2, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
+    {"id": "F150_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0338"}, "freq": 5, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
@@ -276,23 +276,23 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0382"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL1_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 1"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL1_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0388"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL2_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 2"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL2_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038A"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL3_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 3"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL3_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038B"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL4_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 4"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL4_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038C"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL5_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 5"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL5_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 5"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038E"}, "freq": 5, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
@@ -308,7 +308,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0398"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_MISF_ACCEL_CYL6_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 6"}
+    {"id": "F150_PCM_MISF_ACCEL_CYL6_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9844, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 6"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03AF"}, "freq": 0.25, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "from": 2027 },
   "signals": [
@@ -457,7 +457,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05FC"}, "freq": 2, "filter": { "from": 2015 }, "dbgfilter": { "to": 2015, "from": 2027 },
   "signals": [
-    {"id": "F150_PCM_CYL_HEAD_T_SENS_2_RAW", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature, sensor 2"}
+    {"id": "F150_PCM_CYL_HEAD_T_SENS_2_RAW", "path": "Engine", "fmt": { "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature, sensor 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0604"}, "freq": 1, "filter": { "from": 2015 }, "dbgfilter": { "to": 2019, "from": 2027 },
   "signals": [
