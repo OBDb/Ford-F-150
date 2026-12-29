@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F150_BAT_V_7E0: 14.623
   response: 7E80562F442391F
+- expected_values:
+    F150_BAT_V_7E0: 15.036
+  response: 7E80562F4423ABC
