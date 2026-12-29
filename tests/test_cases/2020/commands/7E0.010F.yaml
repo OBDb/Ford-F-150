@@ -12,5 +12,5 @@ test_cases:
     7E803410F43
     OK
 - expected_values:
-    IAT: 53
-  response: 7E803410F5D
+    IAT: 55
+  response: 7E803410F5F
